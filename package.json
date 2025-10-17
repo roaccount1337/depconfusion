@@ -1,0 +1,15 @@
+{
+  "name": "bzhleettest",
+  "version": "0.0.1",
+  "dependencies": {
+    "is": "3.3.1",
+    "@ctrl/tinycolor": "4.1.1",
+    "eslint-config-prettier": "10.1.6",
+    "ghost-lib": "",                   
+    "corp-commons": "5.0.0-fake",       
+    "internal-tool": "*",               
+    "@private/scoped-tool-de-la-muerte": "0.0.1",    
+    "event-stream": "3.3.6",            
+    "lodash": "4.17.15"                 
+  }
+}
